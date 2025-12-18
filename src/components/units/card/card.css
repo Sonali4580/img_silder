@@ -1,0 +1,59 @@
+.box{
+    height: 650px;
+    width:1040px;
+   
+    margin-top: 40px;
+    display:flex;
+    
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+    overflow: hidden;
+    position: relative;
+    
+
+}
+.de4{
+    height:34px;
+    width: 36px;
+    position: absolute;
+    left: 10px;
+    z-index: 20;
+    border-radius: 12px;
+    background-color: black;
+  
+  
+   
+
+}
+.de4 img:nth-child(2){
+    
+    object-fit: contain;
+    
+   
+}
+
+
+.de4:hover{
+    
+}
+
+.edf{
+ height:34px;
+    width: 36px;
+    
+     z-index: 20;
+    
+     position: absolute;
+    right:10px;
+background-color: black;
+      border-radius: 12px;
+   
+
+
+}
+
+.kr{
+    font-size: 48px;
+
+}
