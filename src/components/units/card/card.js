@@ -22,13 +22,7 @@ export default function Card() {
     // Cleanup on unmount
     return () => clearInterval(interval);
   }, [arr.length]);
-  //   const handlePrev = () => {
-  //   setim((img) => (img - 1 + arr.length) % arr.length);
-  // };
-  // const handleNext = () => {
-  //  setim((img) => (img + 1 + arr.length) % arr.length);
-  // };
-
+  
 
 
 

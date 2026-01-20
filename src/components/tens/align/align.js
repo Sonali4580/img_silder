@@ -8,7 +8,7 @@ export default function Align() {
     <div >
 
         <div> 
-            <div className='h1'>
+            <div className='h1 '>
                 Roots remember rain
             </div>
             <div className='subh'>Gardening teaches me patience 
